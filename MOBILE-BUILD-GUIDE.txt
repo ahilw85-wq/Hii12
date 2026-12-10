@@ -1,0 +1,23 @@
+MOBILE BUILD GUIDE (Android)
+=============================
+
+This ZIP includes the plugin source and a GitHub Actions workflow that builds
+the .jar for you using Java 21.
+
+1. Extract this ZIP on your phone.
+2. In a browser, sign in to GitHub and create a NEW repository.
+3. Upload the extracted project files and folders to the repository root.
+   IMPORTANT: include the hidden .github/workflows/build.yml file.
+   If your file picker hides .github, enable "show hidden files".
+4. Commit the upload to the main branch.
+5. Open the repository's Actions tab.
+6. Open "Build AllCustomWeapons" and wait for the run to finish.
+7. Open the successful run and download the artifact named
+   "AllCustomWeapons-JAR".
+8. Extract the downloaded artifact ZIP. It contains AllCustomWeapons-1.0.0.jar.
+9. Upload ONLY that .jar file to your Paper server's plugins folder.
+10. Restart the server and run /plugins.
+
+If the Actions run fails, open it, copy the red error log, and share it for help.
+
+This is source code, not a precompiled plugin JAR.
